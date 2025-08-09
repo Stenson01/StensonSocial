@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "568259989274",
+    "project_id": "my-application-c83c6",
+    "storage_bucket": "my-application-c83c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568259989274:android:8e7a43b253d1032352a6a3",
+        "android_client_info": {
+          "package_name": "com.example.businessapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGdbJ0tve7lrcmtFp_PdkdMf9uDpxM6lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568259989274:android:a276d0207effd8e052a6a3",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGdbJ0tve7lrcmtFp_PdkdMf9uDpxM6lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:568259989274:android:4c15010d91d434e852a6a3",
+        "android_client_info": {
+          "package_name": "com.example.stensonsocial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGdbJ0tve7lrcmtFp_PdkdMf9uDpxM6lk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
